@@ -1,0 +1,51 @@
+MultiPlayer License Agreement
+
+Copyright (c) 2026 Muhammad Ilyas (root-ilyas). All rights reserved.
+
+This agreement covers the MultiPlayer application for Android ("the App"), including every version published on
+https://github.com/root-ilyas/multiplayer/releases. The App's source code is not published and is not licensed to you.
+
+1. What you may do
+   You may download the App from the official Releases page and install and use it on devices you own or control,
+   for personal, non-commercial purposes, free of charge.
+
+2. What you may not do
+   You may not, without written permission from the author:
+   a. copy, redistribute, upload, sell, rent, lease or sublicense the App or any part of it;
+   b. modify the App or create derivative works from it;
+   c. decompile, disassemble or reverse engineer the App, or try to extract its source code, except to the extent the
+      law of your country allows this despite this restriction;
+   d. remove or change copyright, name or branding notices;
+   e. use the App, its name or its icon in a way that suggests it is your own work or that the author endorses you;
+   f. use the App for any unlawful purpose, or to infringe the rights of others.
+   To share the App with a friend, send them the link to the Releases page instead of the file.
+
+3. Third-party components
+   The App contains open-source components that are licensed under their own terms, listed in NOTICE.md. Those terms
+   apply to those components. Nothing in this agreement limits your rights under them.
+
+4. Online services
+   The App can connect to third-party services such as YouTube Music. Those services are not provided or controlled by
+   the author, and your use of them is subject to their own terms. The App is independent and is not affiliated with,
+   endorsed by or sponsored by Google or YouTube. You are responsible for how you use it and for following the laws
+   that apply to you.
+
+5. Updates
+   The App can check for and install updates from the Releases page. You may stop receiving updates by not installing
+   them or by uninstalling the App. Some updates may be marked as required to keep using the App.
+
+6. No warranty
+   The App is provided "as is" and "as available", without warranty of any kind, express or implied, including
+   fitness for a particular purpose, availability, accuracy or non-infringement. Online features can stop working at
+   any time because third-party services change.
+
+7. Limitation of liability
+   To the maximum extent permitted by law, the author is not liable for any loss, damage or data loss arising from the
+   use of or inability to use the App.
+
+8. Termination
+   This agreement ends automatically if you break it. When it ends you must stop using the App and delete all copies.
+
+9. Contact
+   Questions or permission requests: open an issue at https://github.com/root-ilyas/multiplayer/issues or use the contact
+   form at https://root-ilyas.vercel.app.

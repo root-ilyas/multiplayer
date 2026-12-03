@@ -1,0 +1,38 @@
+name: Bug report
+description: Something is broken or behaves wrongly
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: MultiPlayer version
+      description: Settings → About
+      placeholder: "2.9.1"
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: "Realme GT, Android 15"
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open ...\n2. Tap ...\n3. ..."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where?
+      options: [Video player, Music player, Online music, Downloads, Listen together, Visualizer, Updates, Other]
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or video
+      description: Drag files here. Remove anything personal first.
